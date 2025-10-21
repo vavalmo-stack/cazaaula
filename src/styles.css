@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(#f0e4d7, #d8c3a5);
+  color: #222;
+  text-align: center;
+}
+.menu, .hud {
+  padding: 20px;
+}
+button {
+  background: #a47c48;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+button:hover {
+  background: #8b653a;
+}
